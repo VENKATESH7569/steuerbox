@@ -1,0 +1,14 @@
+{
+  "year": 2026,
+  "reviewed": "2026-12-13",
+  "notice": "Preparation only. Gross receipt totals do not establish deductions.",
+  "homeoffice_reference": {"eur_per_day": 6, "eur_annual_cap": 1260, "source": "https://www.gesetze-im-internet.de/estg/__4.html", "note": "Check eligibility and workday records separately; not inferred from purchases."},
+  "categories": {
+    "Arbeitsmittel": {"anlage": "Anlage N", "keywords": ["tastatur", "monitor", "fachbuch", "büromaterial"], "check": "Keep the receipt and document the work-related share."},
+    "Fortbildung": {"anlage": "Anlage N", "keywords": ["seminar", "fortbildung", "kursgebühr"], "check": "Keep the invoice and evidence of the professional connection."},
+    "Werbungskosten": {"anlage": "Anlage N", "keywords": ["berufsverband", "bewerbungskosten"], "check": "Document the connection to employment."},
+    "Homeoffice-Pauschale": {"anlage": "Anlage N", "keywords": ["homeoffice-pauschale", "tagespauschale"], "check": "Keep an eligible workday log; receipt totals are not the daily allowance."},
+    "Handwerkerleistungen": {"anlage": "Anlage Haushaltsnahe Aufwendungen", "keywords": ["handwerkerleistung", "monteurstunde"], "check": "Verify labour versus materials and evidence of bank payment."},
+    "Spenden": {"anlage": "Anlage Sonderausgaben", "keywords": ["zuwendungsbestätigung", "spendenbescheinigung"], "check": "Check whether a donation confirmation or other proof is needed."}
+  }
+}
